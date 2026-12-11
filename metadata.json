@@ -1,0 +1,6 @@
+{
+  "name": "OPD Flow Study",
+  "description": "Evidence-based study of outpatient patient flow, operational bottlenecks, and AI-assisted management solutions in Indian hospitals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
